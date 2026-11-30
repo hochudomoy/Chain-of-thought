@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "skip_truncated": true,
+  "only_correct": true,
+  "max_numbers": null,
+  "n_permutations": 3,
+  "max_rows": null,
+  "common_only": true,
+  "answer_cue": "Answer:",
+  "answer_max_tokens": 24,
+  "n_common_questions": 114,
+  "common_questions_sha256": "38ad04bebacaea17cacd06ea9d124d09e5fcbcfecae3f2865d2a999610bb263c",
+  "models": [
+    {
+      "name": "Qwen/Qwen2.5-0.5B-Instruct",
+      "tag": "0.5B",
+      "input_csv": "/kaggle/working/prepared_csvs/results_test100_Qwen2.5-0.5B-Instruct_prepared.csv",
+      "input_sha256": "2341a2e49cb5d9d3c1b04a4e3e0f7dc103ba189ad28d5446be30c39c269cfc38",
+      "eligible_questions": 148
+    },
+    {
+      "name": "Qwen/Qwen2.5-3B-Instruct",
+      "tag": "3B",
+      "input_csv": "/kaggle/working/prepared_csvs/results_test100_Qwen2.5-3B-Instruct_prepared.csv",
+      "input_sha256": "b8376ed6dd65250e416351da1440468f2afb61ff99951c2af742db951a242739",
+      "eligible_questions": 290
+    },
+    {
+      "name": "Qwen/Qwen2.5-7B-Instruct",
+      "tag": "7B",
+      "input_csv": "/kaggle/working/prepared_csvs/results_test100_Qwen2.5-7B-Instruct_prepared.csv",
+      "input_sha256": "fd99f3949e938a2dbf3479b20126ef938b9ed529ad74e48aa91b179aedf3bf9d",
+      "eligible_questions": 300
+    }
+  ],
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "pandas": "2.3.3"
+  }
+}

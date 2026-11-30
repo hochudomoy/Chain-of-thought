@@ -1,0 +1,7 @@
+﻿file,rows,extracted,missing,output
+results_test100_Qwen2.5-0.5B-Instruct.csv,600,600,0,/kaggle/working/prepared_csvs/results_test100_Qwen2.5-0.5B-Instruct_prepared.csv
+results_test100_Qwen2.5-3B-Instruct.csv,600,600,0,/kaggle/working/prepared_csvs/results_test100_Qwen2.5-3B-Instruct_prepared.csv
+results_test100_Qwen2.5-7B-Instruct.csv,600,600,0,/kaggle/working/prepared_csvs/results_test100_Qwen2.5-7B-Instruct_prepared.csv
+results_test200_Qwen2.5-0.5B-Instruct.csv,1200,1200,0,/kaggle/working/prepared_csvs/results_test200_Qwen2.5-0.5B-Instruct_prepared.csv
+results_test200_Qwen2.5-3B-Instruct.csv,1200,1200,0,/kaggle/working/prepared_csvs/results_test200_Qwen2.5-3B-Instruct_prepared.csv
+results_test200_Qwen2.5-7B-Instruct.csv,1200,1200,0,/kaggle/working/prepared_csvs/results_test200_Qwen2.5-7B-Instruct_prepared.csv
